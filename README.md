@@ -1,59 +1,128 @@
 # Juliana Araújo Costa
 
-### Full Stack Developer · Software Engineering · Product-minded
+### Full Stack Software Engineer | React, Next.js, TypeScript, Node.js & AI Automation
 
-Hey, there! 👋
+📍 Natal, Brazil · 🌎 Open to Remote Opportunities Worldwide
 
-I'm a **Full Stack Developer** with 5+ years of experience building digital products, web applications, and technology-driven solutions.
+I’m a **Full Stack Software Engineer with 5+ years of experience** building, maintaining, and evolving production web applications and digital products.
 
-My journey started in front-end development, but curiosity about how things work led me deeper into backend engineering, infrastructure, integrations, and system architecture.
+My background spans frontend and backend development, API integrations, database management, cloud infrastructure, and workflow automation. I work across the entire development lifecycle, from understanding business requirements and designing solutions to implementation, deployment, and production maintenance.
 
-Today, I work across the entire development lifecycle — from designing interfaces and building APIs to managing databases, configuring servers, and connecting complex systems.
+I have a strong background in **React, Next.js, TypeScript, Node.js, PHP, and Laravel**, combined with extensive experience building custom WordPress solutions and integrating third-party platforms.
 
-I'm particularly interested in the intersection of **software engineering, product thinking, and digital experiences**: understanding problems, connecting ideas, and turning them into scalable, useful solutions.
+I'm also interested in the intersection of software engineering and AI, exploring how LLMs, intelligent automation, and AI-assisted development can improve the way we build and operate software.
 
-Beyond client projects, I also explore independent products and SaaS ideas, experimenting with new technologies and AI-powered workflows.
+I value clean code, maintainable architectures, performance, accessibility, and solutions that solve real-world problems.
 
-## What I work with 🛠️
+---
 
-- **Front-end:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
-- **Back-end:** Node.js, NestJS, Express, PHP, Laravel, Python
-- **APIs & Integrations:** REST, GraphQL, third-party APIs, webhooks
-- **CMS & Digital Platforms:** WordPress, custom themes, plugins, Elementor
-- **Databases:** MySQL, PostgreSQL, Supabase, MongoDB
-- **Infrastructure & DevOps:** Linux, Nginx, Docker, Cloudflare, Vercel, AWS
-- **Automation:** n8n, workflow orchestration, API integrations
-- **AI & Development:** AI-assisted development, LLM integrations, automation workflows
+## 💻 Technical Skills
 
-## Beyond the code 🧠
+**Frontend Development**
+- React.js, Next.js, TypeScript, JavaScript (ES6+)
+- Tailwind CSS, HTML5, CSS3
+- Vue.js, Responsive Design, Component Architecture
+- Web Accessibility, Core Web Vitals
 
-I enjoy working beyond implementation: understanding business requirements, structuring solutions, making technical decisions, and connecting different parts of a product.
+**Backend Development**
+- Node.js, Express.js, NestJS
+- PHP, Laravel
+- Python (Automation)
+- REST APIs, GraphQL, Authentication
+- Third-party Integrations & Payment Gateways
 
-Some areas I'm particularly interested in:
+**Databases & Data**
+- PostgreSQL, MySQL, Supabase
+- MongoDB
+- Database Design & Query Optimization
 
-- Software architecture and system design
-- AI-powered applications and intelligent automation
-- SaaS products and digital ecosystems
-- Developer experience and engineering workflows
-- Product strategy and technical leadership
+**Cloud, Infrastructure & DevOps**
+- Linux, Nginx, Docker
+- AWS (EC2, S3)
+- Cloudflare, Vercel
+- Git, GitHub, CI/CD
+- Server Administration & Deployment
 
-## Currently exploring 🚀
+**AI & Automation**
+- n8n Workflow Automation
+- LLM Integrations & AI-powered Workflows
+- ElevenLabs API
+- Claude, GitHub Copilot, ChatGPT
+- Prompt Engineering & AI-assisted Development
 
-I'm continuously deepening my knowledge of software architecture, AI engineering, cloud infrastructure, and the decisions involved in building and scaling software products.
+**CMS & Digital Platforms**
+- WordPress (Custom Themes, Plugins & Full Site Editing)
+- Elementor (Custom Widgets)
+- Mautic, Mailchimp
+- Marketing Automation & CRM Integrations
 
-## Connect with me 💌
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julianatsoc/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/julianatsoc/)
+## 💼 Professional Experience
 
-## Tech Stack 👩🏻‍💻
+**The Intercept Brasil** — Mid-Level Full Stack Developer  
+*May 2026 – Present*
 
-[![My Skills](https://skillicons.dev/icons?i=php,wordpress,react,nextjs,js,ts,python,mysql,postgres,supabase,laravel,nodejs,nestjs,express,tailwind,docker,linux,cloudflare,aws,vercel,nginx,github,graphql&theme=dark&perline=8)](https://skillicons.dev)
+Working across frontend applications, backend integrations, WordPress infrastructure, and automation workflows in a digital media environment.
 
-## A little about me 👀
+**Braso Soluções Tecnológicas** — Full Stack Developer  
+*September 2021 – May 2026*
 
-- I started in front-end development and somehow ended up enjoying server administration.
-- I believe good software is as much about understanding the problem as it is about writing the code.
-- I have a soft spot for side projects, ambitious ideas, and connecting things that weren't initially designed to work together.
-- I enjoy exploring the boundaries between technology, communication, and product experience.
-- And yes, I still love emojis. A little too much. 💅🦭
+Progressed from Junior Developer to Mid-Level Full Stack Developer, working on web applications, institutional platforms, custom WordPress development, API integrations, and production environments.
+
+**Empresa Júnior da ECT – UFRN** — Web Developer  
+*February 2021 – April 2021*
+
+Developed websites and landing pages, participating in the full delivery process, from requirements gathering to deployment.
+
+---
+
+## 🚀 What I'm Interested In
+
+- Full Stack Software Engineering
+- Scalable Web Applications & SaaS Products
+- Software Architecture & System Design
+- AI Integration & Intelligent Automation
+- Cloud Infrastructure & DevOps
+- Technical Problem Solving
+- Product Engineering
+
+I enjoy understanding the bigger picture behind software: not just how to implement a feature, but why it exists, how it connects to the rest of the system, and how it can evolve.
+
+---
+
+## 📚 Education
+
+**FIAP** — Systems Analysis and Development  
+*Technologist Degree · In Progress*
+
+**Federal University of Rio Grande do Norte (UFRN)**  
+Bachelor of Science and Technology · Incomplete
+
+---
+
+## 🌎 Languages
+
+- Portuguese — Native
+- English — Upper-Intermediate (B2)
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with engineers, product builders, and teams working on meaningful technology.
+
+- **Portfolio:** [julianatsoc.dev](https://julianatsoc.dev)
+- **LinkedIn:** [linkedin.com/in/julianatsoc](https://www.linkedin.com/in/julianatsoc/)
+- **GitHub:** [github.com/julianatsoc](https://github.com/julianatsoc)
+- **Email:** julianatsoc28@gmail.com
+
+---
+
+## ⚡ Beyond the Code
+
+- I started in frontend development and gradually became fascinated by backend engineering and infrastructure.
+- I enjoy building side projects and exploring ideas that could become real products.
+- I'm particularly curious about how technology, communication, and product experience intersect.
+- I believe the best engineers never stop asking why.
+- And yes, I still use too many emojis. 💅🦭
